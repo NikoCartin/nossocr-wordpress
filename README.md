@@ -41,6 +41,15 @@ Improvements led by **Nícolas Cartín Reyes, Lead Developer**: mobile product i
 - Focused validation of the latest initial shipping choice passed, but the broader audit retains address-transfer, shipping-choice and empty-filter findings pending their own regression. The full purchase workflow is not represented as approved.
 - Implementation and detailed evidence remain private. No conversion or revenue impact has been measured.
 
+## Featured case study: Royal Plus Responsive Homepage Hero
+
+An approved homepage hero refinement led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer**, with Manus-assisted implementation and QA. The Elementor hero returns to the original edge-to-edge product photo, using split copy/photo layouts on desktop and landscape and an image-first, centered presentation on portrait phones. The latest mobile-only framing shows more ankles and black tights while keeping both shoes complete and the CTA visible within the first screen at tested mobile sizes; desktop was unchanged.
+
+- [Read the sanitized Royal Plus hero case study](case-studies/royal-plus-responsive-hero.md).
+- The latest hero received explicit user approval on December 2, 2026, Costa Rica time. Only the hero changed; WhatsApp, prices and inventory were untouched.
+- The original simplified release was checked at 11 viewport sizes in Chromium and WebKit. The final mobile-framing release was separately checked at the same 11 sizes in WebKit, confirming image loading, no photo/copy overlap and first-screen CTA visibility.
+- These checks are not real-device certification or checkout validation. No CRO or revenue impact was measured. This narrative-only GitHub update does not deploy WordPress changes.
+
 ## Case-study index
 
 | Case study | Technical focus | Delivery status |
@@ -49,6 +58,7 @@ Improvements led by **Nícolas Cartín Reyes, Lead Developer**: mobile product i
 | [Collection Filtering and Responsive UX](case-studies/collection-filter-sidebar.md) | Contextual Categories, Brands, Color, and Size filtering with responsive UX and release QA | Deployed; 19 new shop and regression checks passed |
 | [Cart, Checkout and Shipping UX](case-studies/cart-checkout-workflow.md) | Mobile cart clarity, address/contact handling, shipping conditions and workflow QA | Improvements deployed; full workflow approval remains pending |
 | [Platform Maintenance and Smoke QA](case-studies/platform-maintenance-qa.md) | WordPress and WooCommerce maintenance with limited storefront and checkout verification | Updates completed; smoke test passed, full purchase workflow not certified |
+| [Royal Plus Responsive Homepage Hero](case-studies/royal-plus-responsive-hero.md) | Edge-to-edge product photography, orientation-aware layout and mobile framing | Latest hero approved December 2, 2026; final framing checked at 11 viewport sizes in WebKit |
 
 ## Project focus
 
