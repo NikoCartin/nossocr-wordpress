@@ -10,6 +10,17 @@ As Lead Developer, Nícolas Cartín Reyes developed the storefront from scratch 
 
 ![NossoCR storefront homepage](assets/nosso-storefront.png)
 
+## Featured case study: Melissa Collection-First Homepage
+
+A new collection-first homepage hero implemented on December 9, 2026, led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer and Visual Designer**, with Manus-assisted implementation and QA. The user’s desktop and mobile HTML mockups became a scoped, responsive Elementor hero within the existing WordPress/WooCommerce storefront, without a rebuild or runtime JavaScript in the hero.
+
+The pink composition combines plum and fuchsia Poppins typography, three staggered pastel circles and the supplied product photography. A semantic `h1` and real CTA lead to the Melissa collection. The Royal Plus 40% promotion now sits in a separate section below “Lo nuevo en NOSSO,” preserving the newest products and the new hero.
+
+- [Read the Melissa homepage case study](case-studies/melissa-collection-homepage.md).
+- Historical implementation QA covered 10 viewport sizes per engine in Chromium and WebKit for the hero, including mobile collection navigation and existing filter opening. The secondary promotion received separate checks at nine sizes per engine and product-CTA validation.
+- These tests were not rerun for this documentation update and are not physical Safari-device certification. No conversion, revenue or performance uplift was measured.
+- [Visit the live storefront](https://nossocr.com/) or [view the portfolio project](https://nikocartin.github.io/#nosso-melissa-homepage).
+
 ## Featured case study: NossoCR Melissa Catalog, SEO, and Campaign Update
 
 The initial project covered three workstreams: preparing WooCommerce bulk-import files for 21 new products and updates to 22 existing products; writing and validating 21 unique SEO titles and short descriptions; and designing Spanish and English Melissa Reels artwork. The final full catalog and SEO import was not confirmed. Later presentation-only updates added a scoped `Sold out` label and refined selected product-page accents to the approved brand palette. The label and styling were checked on the live site; stock, sale amounts, and prices were not changed, and no conversion impact is claimed.
@@ -41,24 +52,22 @@ Improvements led by **Nícolas Cartín Reyes, Lead Developer**: mobile product i
 - Focused validation of the latest initial shipping choice passed, but the broader audit retains address-transfer, shipping-choice and empty-filter findings pending their own regression. The full purchase workflow is not represented as approved.
 - Implementation and detailed evidence remain private. No conversion or revenue impact has been measured.
 
-## Featured case study: Royal Plus Responsive Homepage Hero
+## Earlier case study: Royal Plus Responsive Homepage Hero
 
-An approved homepage hero refinement led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer**, with Manus-assisted implementation and QA. The Elementor hero returns to the original edge-to-edge product photo, using split copy/photo layouts on desktop and landscape and an image-first, centered presentation on portrait phones. The latest mobile-only framing shows more ankles and black tights while keeping both shoes complete and the CTA visible within the first screen at tested mobile sizes; desktop was unchanged.
+The [Royal Plus hero case study](case-studies/royal-plus-responsive-hero.md) preserves the earlier snapshot approved on December 2, 2026. It credits **Nícolas Cartín Reyes (@NikoCartin), Lead Developer**, with Manus-assisted implementation and QA. On December 9, the [Melissa collection-first homepage](case-studies/melissa-collection-homepage.md) replaced that hero, and the promotion moved below “Lo nuevo en NOSSO.”
 
-- [Read the sanitized Royal Plus hero case study](case-studies/royal-plus-responsive-hero.md).
-- The latest hero received explicit user approval on December 2, 2026, Costa Rica time. Only the hero changed; WhatsApp, prices and inventory were untouched.
-- The original simplified release was checked at 11 viewport sizes in Chromium and WebKit. The final mobile-framing release was separately checked at the same 11 sizes in WebKit, confirming image loading, no photo/copy overlap and first-screen CTA visibility.
-- These checks are not real-device certification or checkout validation. No CRO or revenue impact was measured. This narrative-only GitHub update does not deploy WordPress changes.
+The earlier simplified release was checked at 11 viewport sizes in Chromium and WebKit. Its final mobile framing was separately checked at the same 11 sizes in WebKit. Those historical checks apply only to the earlier hero, not the new Melissa hero or relocated promotion. They were not real-device certification or checkout validation, and no CRO or revenue impact was measured.
 
 ## Case-study index
 
 | Case study | Technical focus | Delivery status |
 | --- | --- | --- |
+| [Melissa Collection-First Homepage](case-studies/melissa-collection-homepage.md) | Scoped CSS Grid hero, responsive product photography and separate promotional section | Implemented December 9, 2026; historical hero QA at 10 sizes per engine and secondary-section QA at nine per engine in Chromium and WebKit |
 | [Melissa Catalog, SEO, and Campaign Update](case-studies/woocommerce-bulk-catalog-upload.md) | Catalog validation, SEO copy, bilingual campaign design, brand-color refinement and scoped availability messaging | Files and artwork prepared; final catalog/SEO import not confirmed; live badge and styling checks recorded; no conversion result claimed |
 | [Collection Filtering and Responsive UX](case-studies/collection-filter-sidebar.md) | Contextual Categories, Brands, Color, and Size filtering with responsive UX and release QA | Deployed; 19 new shop and regression checks passed |
 | [Cart, Checkout and Shipping UX](case-studies/cart-checkout-workflow.md) | Mobile cart clarity, address/contact handling, shipping conditions and workflow QA | Improvements deployed; full workflow approval remains pending |
 | [Platform Maintenance and Smoke QA](case-studies/platform-maintenance-qa.md) | WordPress and WooCommerce maintenance with limited storefront and checkout verification | Updates completed; smoke test passed, full purchase workflow not certified |
-| [Royal Plus Responsive Homepage Hero](case-studies/royal-plus-responsive-hero.md) | Edge-to-edge product photography, orientation-aware layout and mobile framing | Latest hero approved December 2, 2026; final framing checked at 11 viewport sizes in WebKit |
+| [Royal Plus Responsive Homepage Hero](case-studies/royal-plus-responsive-hero.md) | Earlier edge-to-edge product photography, orientation-aware layout and mobile framing | December 2, 2026 snapshot; promotion now below newest products; original QA remains specific to the earlier hero |
 
 ## Project focus
 
@@ -70,7 +79,7 @@ An approved homepage hero refinement led by **Nícolas Cartín Reyes (@NikoCarti
 
 ## Project lead
 
-Nícolas Cartín Reyes, Lead Developer
+Nícolas Cartín Reyes (@NikoCartin), Lead Developer and Visual Designer
 
 ## Public portfolio
 

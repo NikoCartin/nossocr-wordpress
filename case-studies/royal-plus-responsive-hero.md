@@ -8,7 +8,7 @@
 
 **Date:** December 2026
 
-**Status:** Implemented; latest hero explicitly approved on December 2, 2026, Costa Rica time
+**Status:** Earlier snapshot explicitly approved on December 2, 2026, Costa Rica time. The [Melissa collection-first homepage](melissa-collection-homepage.md) replaced this hero on December 9, and the Royal Plus promotion now sits below “Lo nuevo en NOSSO.” The original implementation and QA below describe only the earlier hero; they do not validate the new hero or relocated promotion.
 
 ## Overview
 
