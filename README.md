@@ -58,6 +58,15 @@ The [Royal Plus hero case study](case-studies/royal-plus-responsive-hero.md) pre
 
 The earlier simplified release was checked at 11 viewport sizes in Chromium and WebKit. Its final mobile framing was separately checked at the same 11 sizes in WebKit. Those historical checks apply only to the earlier hero, not the new Melissa hero or relocated promotion. They were not real-device certification or checkout validation, and no CRO or revenue impact was measured.
 
+## Featured case study: Instagram Carousel and Launch Caption
+
+A design and marketing contribution led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer**, with Claude-assisted layout and copywriting. It consists of a five-slide 9:16 Instagram carousel announcing a new Melissa collection at Nosso, using model photography, a Nosso-only brand header and an online-buying message, plus a Spanish caption with a hook, a clear call to action and five hashtags.
+
+- [Read the sanitized case study](case-studies/instagram-carousel-campaign.md).
+- [View the carousel preview](assets/nosso-instagram-carousel-preview.webp).
+- Each slide was exported and reviewed at 1080 x 1920 px. It was not tested in the Instagram app on a real device.
+- Artwork and caption are prepared; live publication and performance are not confirmed, and no reach, engagement or sales impact is claimed.
+
 ## Case-study index
 
 | Case study | Technical focus | Delivery status |
@@ -68,6 +77,7 @@ The earlier simplified release was checked at 11 viewport sizes in Chromium and 
 | [Cart, Checkout and Shipping UX](case-studies/cart-checkout-workflow.md) | Mobile cart clarity, address/contact handling, shipping conditions and workflow QA | Improvements deployed; full workflow approval remains pending |
 | [Platform Maintenance and Smoke QA](case-studies/platform-maintenance-qa.md) | WordPress and WooCommerce maintenance with limited storefront and checkout verification | Updates completed; smoke test passed, full purchase workflow not certified |
 | [Royal Plus Responsive Homepage Hero](case-studies/royal-plus-responsive-hero.md) | Earlier edge-to-edge product photography, orientation-aware layout and mobile framing | December 2, 2026 snapshot; promotion now below newest products; original QA remains specific to the earlier hero |
+| [Instagram Carousel and Launch Caption](case-studies/instagram-carousel-campaign.md) | Five-slide 9:16 carousel with model photography, Nosso-only branding and a hook, call-to-action and five-hashtag caption | Artwork and caption prepared; publication and performance not confirmed |
 
 ## Project focus
 
