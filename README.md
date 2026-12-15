@@ -10,6 +10,15 @@ As Lead Developer, Nícolas Cartín Reyes developed the storefront from scratch 
 
 ![NossoCR storefront homepage](assets/nosso-storefront.png)
 
+## Featured case study: Site-Wide Visual System, Product Page Template and Homepage Refresh
+
+A deployed redesign led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer and Visual Designer**, with Claude-assisted design, copy, code and verification. One dynamic product-page template now serves every product, a shared palette and type system covers the header, footer, collections, cart, account and contact pages, and the homepage gained a trust strip, category entry points, a family-story section and WhatsApp help. Product photos were measured and re-centered where needed.
+
+- [Read the sanitized case study](case-studies/site-visual-system-and-product-page.md).
+- ![Product page preview](assets/nosso-pdp-top.webp)
+- Checked with screenshots at 1440 px and 390 px; product-photo centering was measured on the live page. Checkout was not exercised and no orders or payments were created.
+- No conversion or revenue impact was measured. The exchange policy and family-story copy are pending owner confirmation. Implementation code stays in the private maintenance repository, and this update does not deploy WordPress changes.
+
 ## Featured case study: Melissa Collection-First Homepage
 
 A new collection-first homepage hero implemented on December 9, 2026, led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer and Visual Designer**, with Manus-assisted implementation and QA. The user’s desktop and mobile HTML mockups became a scoped, responsive Elementor hero within the existing WordPress/WooCommerce storefront, without a rebuild or runtime JavaScript in the hero.
@@ -71,6 +80,7 @@ A design and marketing contribution led by **Nícolas Cartín Reyes (@NikoCartin
 
 | Case study | Technical focus | Delivery status |
 | --- | --- | --- |
+| [Site-Wide Visual System and Product Page Template](case-studies/site-visual-system-and-product-page.md) | Dynamic product template, shared palette and type, centered product photography and homepage buyer-journey sections | Deployed December 15, 2026; screenshot checks at two widths; checkout not exercised; owner confirmation pending on two content items |
 | [Melissa Collection-First Homepage](case-studies/melissa-collection-homepage.md) | Scoped CSS Grid hero, responsive product photography and separate promotional section | Implemented December 9, 2026; historical hero QA at 10 sizes per engine and secondary-section QA at nine per engine in Chromium and WebKit |
 | [Melissa Catalog, SEO, and Campaign Update](case-studies/woocommerce-bulk-catalog-upload.md) | Catalog validation, SEO copy, bilingual campaign design, brand-color refinement and scoped availability messaging | Files and artwork prepared; final catalog/SEO import not confirmed; live badge and styling checks recorded; no conversion result claimed |
 | [Collection Filtering and Responsive UX](case-studies/collection-filter-sidebar.md) | Contextual Categories, Brands, Color, and Size filtering with responsive UX and release QA | Deployed; 19 new shop and regression checks passed |
