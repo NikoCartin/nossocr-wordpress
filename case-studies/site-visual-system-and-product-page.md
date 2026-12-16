@@ -76,7 +76,7 @@ Every product category and brand archive previously opened with the same generic
 
 - a name and a short line of copy per category or brand (Women, Men, Kids, Girls, Shoes, Melissa and its sub-collections, Lunender, Hangar 33, Infanti, Brands), with an automatic fallback to the term name and description for any term without custom copy;
 - a horizontal background with the text over a dark brown gradient. The first version used a side-by-side layout with small photo cards and was rejected on review as not representative enough;
-- the background is a strip of up to five photos from in-stock products of that category or brand (one per sub-category on parent categories). This is a stopgap: the media library holds product photography but no horizontal campaign photos per brand;
+- the background is a strip of five photos picked evenly across all in-stock products of that category or brand (not just the newest, with duplicates removed, Melissa shoes excluded from the Women page and the selection rotating daily). A first version used the newest products and looked repetitive on review. This is a stopgap: the media library holds product photography but no horizontal campaign photos per brand;
 - a real horizontal photo can replace the strip for any category or brand by uploading it to the media library with the slug `hero-` plus the category or brand slug, with no code change;
 - the layout stacks on mobile, and a constant turns the hero off.
 
