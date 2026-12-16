@@ -53,7 +53,7 @@ The family-story copy draws on context supplied by the project lead and on the d
 ## Buyer journey additions
 
 - **WhatsApp size help** on every product page, with the product name prefilled in the message.
-- **Exchange and warranty block** on every product page, taken from the distributor's public site: size or factory-defect exchanges within five business days, items returned tagged and unused, and no returns for misuse or improper washing.
+- **Exchange and returns block** on every product page. It first reused the distributor's five-business-day terms and was later replaced with the store's own 30-day terms (unused, no visible wear, original packaging; factory defects and store errors at no cost to the customer), with a link to the full policy page.
 - **Price formatting.** The store's thousands separator contained a stray space, which printed prices with a gap before the comma. It was corrected globally.
 
 ## Instagram and motion work
@@ -62,9 +62,31 @@ The family-story copy draws on context supplied by the project lead and on the d
 - A five-hashtag Instagram description for the reel.
 - A standing design rule for all Instagram work: Melissa products are always named with their original model names, never with generic descriptions.
 
+## Policy pages and footer help column
+
+- Four editable WordPress pages were added: Exchanges and Returns, Terms and Conditions, Frequently Asked Questions and Privacy Policy. They are created once and never overwritten, so the owner can edit them in the normal page editor.
+- Return terms agreed with the project lead: 30 days, product unused with no visible wear, original packaging. The rest is a basic template: proof of purchase, steps through WhatsApp, exchange or refund to the original payment method, no cost to the customer for factory defects or store errors, and customer-paid return shipping for size or change-of-mind returns (or a free drop-off at the store).
+- The template was checked against Costa Rican consumer rules (the 8-day right of withdrawal for distance sales, prior information duties for electronic sales, and personal-data protection). It states that these statutory rights are not limited. This is a working draft, not legal advice.
+- Competitor check: large international chains selling in the country publish 30-day returns in original condition with tags, which supports the chosen window. No Costa Rican local competitor policies could be found or verified, so none are claimed.
+- A new footer "Ayuda" column links the four pages on desktop, tablet and mobile, and checkout shows a short plain-text note pointing to the terms. The note was added in code only and has not been viewed live.
+
+## Category and brand hero
+
+Every product category and brand archive previously opened with the same generic "Tienda NOSSO" heading. A new hero replaces it, built from the term itself:
+
+- a name and a short line of copy per category or brand (Women, Men, Kids, Girls, Shoes, Melissa and its sub-collections, Lunender, Hangar 33, Infanti, Brands), with an automatic fallback to the term name and description for any term without custom copy;
+- two or three photos taken automatically from in-stock products of that category or brand, with one photo per sub-category on parent categories so the hero shows variety;
+- a layout that stacks on mobile, with a switch to turn the hero off.
+
+The first version rendered inside the filter column on brand pages. It was fixed by placing the hero before the archive template instead of inside it.
+
+## Melissa naming audit
+
+Against the standing rule that Melissa products carry their original model names: all Melissa product titles in the catalog were scanned and contain the model name; no unverified claims were found beyond the ones the project lead later approved for the Melissa hero; the Melissa Costa Rica logo is not used on any Nosso artwork. Findings left for the owner: a few product titles that are generic or inconsistent, product-grid image alt text that is still a file name, and the "Melissa Costa Rica" logo still used as the thumbnail of two Melissa sub-categories. Campaign artwork was also corrected: product labels use the original model names, while headlines and descriptive copy deliberately do not repeat them.
+
 ## Testing and limits
 
-- Checked with screenshots at 1440 px and 390 px on the homepage, a collection page, cart, account, contact and product pages. Product-page centering was measured numerically on the live page.
+- Checked with screenshots at 1440 px and 390 px on the homepage, a collection page, cart, account, contact, product, policy and category and brand pages (Melissa, Women, Men and one brand at both widths). Product-page centering was measured numerically on the live page.
 - Checkout was not exercised because an empty cart redirects, and no orders or payments were created.
 - Not tested on physical devices or across browsers beyond Chromium. Some secondary pages were reviewed after the first pass only where they were changed.
 - No conversion, revenue or performance uplift was measured, and none is claimed.
@@ -74,7 +96,7 @@ The family-story copy draws on context supplied by the project lead and on the d
 
 - The exchange policy comes from the distributor's site and has not been confirmed as the store's own policy.
 - The family-story copy and the store photographs it uses are pending the owner's confirmation. No photographs are reproduced in this public document.
-- The store has no dedicated policies page yet.
+- The policy pages are drafts built on a basic template. They need the owner's confirmation and a legal review before they are treated as final (see the section below).
 
 ## Public links
 
