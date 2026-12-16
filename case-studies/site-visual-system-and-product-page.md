@@ -72,13 +72,15 @@ The family-story copy draws on context supplied by the project lead and on the d
 
 ## Category and brand hero
 
-Every product category and brand archive previously opened with the same generic "Tienda NOSSO" heading. A new hero replaces it, built from the term itself:
+Every product category and brand archive previously opened with the same generic "Tienda NOSSO" heading. A new full-width hero replaces it:
 
 - a name and a short line of copy per category or brand (Women, Men, Kids, Girls, Shoes, Melissa and its sub-collections, Lunender, Hangar 33, Infanti, Brands), with an automatic fallback to the term name and description for any term without custom copy;
-- two or three photos taken automatically from in-stock products of that category or brand, with one photo per sub-category on parent categories so the hero shows variety;
-- a layout that stacks on mobile, with a switch to turn the hero off.
+- a horizontal background with the text over a dark brown gradient. The first version used a side-by-side layout with small photo cards and was rejected on review as not representative enough;
+- the background is a strip of up to five photos from in-stock products of that category or brand (one per sub-category on parent categories). This is a stopgap: the media library holds product photography but no horizontal campaign photos per brand;
+- a real horizontal photo can replace the strip for any category or brand by uploading it to the media library with the slug `hero-` plus the category or brand slug, with no code change;
+- the layout stacks on mobile, and a constant turns the hero off.
 
-The first version rendered inside the filter column on brand pages. It was fixed by placing the hero before the archive template instead of inside it.
+The first layout also rendered inside the filter column on brand pages. It was fixed by placing the hero before the archive template instead of inside it. Checked at 1440 px and 390 px on Melissa, Women, Men, Kids and one brand page.
 
 ## Melissa naming audit
 
