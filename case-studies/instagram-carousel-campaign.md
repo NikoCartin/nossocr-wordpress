@@ -24,9 +24,9 @@ The creative direction was set by **Nícolas Cartín Reyes (@NikoCartin), Lead D
 | --- | --- |
 | 1. Cover | Announces that the new collection has arrived, with a swipe prompt |
 | 2. Colors | Shows color and finish variety with a model photo |
-| 3. For her | Four model photos of different styles with short descriptive labels |
+| 3. For every style | Four model photos of different styles, each labeled with its original Melissa model name |
 | 4. Mini Melissa | Highlights the kids line |
-| 5. Buy online | Lists nationwide shipping, secure payment by link and in-store pickup, then the nossocr.com call to action |
+| 5. Discover online | Lists nationwide shipping, secure payment by link and in-store pickup, then the nossocr.com call to action |
 
 ## Design decisions
 
@@ -34,7 +34,7 @@ The creative direction was set by **Nícolas Cartín Reyes (@NikoCartin), Lead D
 - Used real model photography supplied with the collection material to show the products worn, instead of isolated product shots alone.
 - Kept headlines and the main content inside the Instagram safe areas, away from the top and bottom interface zones.
 - Applied a Nosso-only brand header. The Melissa Costa Rica logo was intentionally left out because Melissa Costa Rica is a separate project with its own website and social channels.
-- Used short, descriptive labels on the photos rather than product names that could not be verified for each image.
+- Labels on the photos use the original Melissa model names. Two of them were matched to the store catalog by comparing photos and are pending confirmation by the project lead. The kids photo carries the line name only, because no specific model is identifiable.
 - Exported the final slides as numbered JPG files, in swipe order.
 
 ## Caption approach
@@ -48,7 +48,11 @@ Both close with the same five hashtags: #Nosso #Melissa #MiniMelissa #NuevaColec
 
 Example hook (variant 2): "¿Cuál de estas va a ser tu próxima Melissa?"
 
-Example call to action: "Comprá en nossocr.com (link en la bio)".
+Example call to action: "Comprá en nossocr.com (link en la bio)" in the first caption draft.
+
+## Alignment with the Melissa verbal identity guide
+
+After the project lead shared the brand's verbal identity guide, the artwork was revised: headings and calls to action invite instead of selling (discover, explore) and no longer use gendered wording ("for her" and "for the little girls" became "for every style" and "for the smallest ones"). Product labels keep the original model names, while headlines and descriptive copy do not repeat them. The caption and the other campaign pieces were not yet revised against the guide.
 
 ## Scope and limits
 
