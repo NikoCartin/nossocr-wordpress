@@ -75,12 +75,13 @@ The family-story copy draws on context supplied by the project lead and on the d
 Every product category and brand archive previously opened with the same generic "Tienda NOSSO" heading. A new full-width hero replaces it:
 
 - a name and a short line of copy per category or brand (Women, Men, Kids, Girls, Shoes, Melissa and its sub-collections, Lunender, Hangar 33, Infanti, Brands), with an automatic fallback to the term name and description for any term without custom copy;
-- a horizontal background with the text over a dark brown gradient. The first version used a side-by-side layout with small photo cards and was rejected on review as not representative enough;
-- the background is a strip of five photos picked evenly across all in-stock products of that category or brand (not just the newest, with duplicates removed, Melissa shoes excluded from the Women page and the selection rotating daily). A first version used the newest products and looked repetitive on review. This is a stopgap: the media library holds product photography but no horizontal campaign photos per brand;
-- a real horizontal photo can replace the strip for any category or brand by uploading it to the media library with the slug `hero-` plus the category or brand slug, with no code change;
+- a full-width horizontal editorial photo as the background, with the text over a dark brown gradient. Two earlier versions were rejected on review: small photo cards beside the text, and a strip of the newest product photos (not representative and repetitive);
+- the photos are the editorial and campaign images already in the store's media library, assigned per category or brand (Women, Men, Kids, Melissa, Lunender, Hangar 33, Brands and the main sub-categories), each with its own focal point and with the text placed on the side that keeps faces and products clear;
+- categories or brands without an assigned photo fall back to a strip of five products picked evenly across the term;
+- a real horizontal photo can replace any assignment by uploading it to the media library with the slug `hero-` plus the category or brand slug, with no code change;
 - the layout stacks on mobile, and a constant turns the hero off.
 
-The first layout also rendered inside the filter column on brand pages. It was fixed by placing the hero before the archive template instead of inside it. Checked at 1440 px and 390 px on Melissa, Women, Men, Kids and one brand page.
+The first layout also rendered inside the filter column on brand pages. It was fixed by placing the hero before the archive template instead of inside it. Checked at 1440 px and 390 px on Melissa, Women, Men, Kids, Lunender, Hangar 33 and several sub-category pages. Some assignments are provisional: the Kids photo is also used for Infanti and Mini Melissa, and brand attribution of a few editorial photos was not verified.
 
 ## Melissa naming audit
 
