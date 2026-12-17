@@ -95,6 +95,10 @@ After the owner shared the brand's verbal identity guide, the Melissa copy on th
 
 Out-of-stock products now carry an "Agotado" pill in the brand brown. It is a small CSS-only mu-plugin that targets the standard WooCommerce out-of-stock class, so it applies to product cards in listings, related products and the product page without changing templates. On the product page it sits on the main image. Out-of-stock cards also get a slightly dimmed image and hide the sale badge. Checked live on the all-products listing and one product page; collection and home grids showed no sold-out cards at the time, so the badge was not seen there.
 
+## Home trust strip icons
+
+The four-point strip under the home header (official distributor, nationwide shipping, secure payment, store pickup) now has an inline SVG line icon beside each item, in the accent terracotta on the dark brown band. The icons are inline so they add no requests. Checked at desktop and phone widths.
+
 ## Testing and limits
 
 - Checked with screenshots at 1440 px and 390 px on the homepage, a collection page, cart, account, contact, product, policy and category and brand pages (Melissa, Women, Men and one brand at both widths). Product-page centering was measured numerically on the live page.
