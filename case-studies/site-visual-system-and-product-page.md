@@ -91,6 +91,10 @@ Against the standing rule that Melissa products carry their original model names
 
 After the owner shared the brand's verbal identity guide, the Melissa copy on the site (category heroes and the homepage promotion) was reworked to match it: the original jelly positioning without describing jellies as a trend, an aspirational and inviting tone, verbs such as discover and explore instead of purely commercial prompts, and gender-neutral wording where the audience is collective. The guide's sustainability claims were not added to the site because they have not been confirmed by the owner for this store. The remaining Melissa artwork and the Instagram caption were not yet revised against the guide.
 
+## Sold out badge
+
+Out-of-stock products now carry an "Agotado" pill in the brand brown. It is a small CSS-only mu-plugin that targets the standard WooCommerce out-of-stock class, so it applies to product cards in listings, related products and the product page without changing templates. On the product page it sits on the main image. Out-of-stock cards also get a slightly dimmed image and hide the sale badge. Checked live on the all-products listing and one product page; collection and home grids showed no sold-out cards at the time, so the badge was not seen there.
+
 ## Testing and limits
 
 - Checked with screenshots at 1440 px and 390 px on the homepage, a collection page, cart, account, contact, product, policy and category and brand pages (Melissa, Women, Men and one brand at both widths). Product-page centering was measured numerically on the live page.
