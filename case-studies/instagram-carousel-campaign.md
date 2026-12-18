@@ -90,7 +90,7 @@ A follow-up design and copy contribution led by **Nícolas Cartín Reyes (@NikoC
 
 - Six screens were prepared and reviewed as rendered 1080 x 1920 exports. They were not posted and not tested inside the Instagram app on a real device.
 - No reach, engagement, traffic or sales result is claimed.
-- Model photography for the beige and black screens was supplied by the project lead, and its original source is not recorded here. Product and model photography belongs to its respective owners and is shown for portfolio purposes only.
+- Product and model photography belongs to its respective owners and is shown for portfolio purposes only.
 - Updating this public GitHub documentation does not publish the Stories or deploy any WordPress change.
 
 ## Tools
