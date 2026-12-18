@@ -87,7 +87,7 @@ A design and marketing contribution led by **Nícolas Cartín Reyes (@NikoCartin
 | [Cart, Checkout and Shipping UX](case-studies/cart-checkout-workflow.md) | Mobile cart clarity, address/contact handling, shipping conditions and workflow QA | Improvements deployed; full workflow approval remains pending |
 | [Platform Maintenance and Smoke QA](case-studies/platform-maintenance-qa.md) | WordPress and WooCommerce maintenance with limited storefront and checkout verification | Updates completed; smoke test passed, full purchase workflow not certified |
 | [Royal Plus Responsive Homepage Hero](case-studies/royal-plus-responsive-hero.md) | Earlier edge-to-edge product photography, orientation-aware layout and mobile framing | December 2, 2026 snapshot; promotion now below newest products; original QA remains specific to the earlier hero |
-| [Instagram Carousel and Launch Caption](case-studies/instagram-carousel-campaign.md) | Five-slide 9:16 carousel with model photography, Nosso-only branding and a hook, call-to-action and five-hashtag caption; follow-up six-screen Royal Plus color Story sequence | Artwork and caption prepared; publication and performance not confirmed; model-photo Story screens withheld pending photo-source confirmation |
+| [Instagram Carousel and Launch Caption](case-studies/instagram-carousel-campaign.md) | Five-slide 9:16 carousel with model photography, Nosso-only branding and a hook, call-to-action and five-hashtag caption; follow-up six-screen Royal Plus color Story sequence | Artwork and caption prepared; publication and performance not confirmed; Stories not posted or tested in the Instagram app |
 
 ## Project focus
 

@@ -66,7 +66,7 @@ After the project lead shared the brand's verbal identity guide, the artwork was
 
 A follow-up design and copy contribution led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer**, with Claude-assisted layout and Spanish copywriting. It is a six-screen 9:16 Story sequence (1080 x 1920 px) for Melissa Royal Plus in brown, beige and black, built to be viewed as one short story instead of six separate posts.
 
-![Three of the six Story screens: hook, details and closing](../assets/nosso-royal-plus-story-preview.webp)
+![The six Royal Plus Story screens in viewing order](../assets/nosso-royal-plus-story-preview.webp)
 
 ### Story structure
 
@@ -88,7 +88,7 @@ A follow-up design and copy contribution led by **Nícolas Cartín Reyes (@NikoC
 
 - Six screens were prepared and reviewed as rendered 1080 x 1920 exports. They were not posted and not tested inside the Instagram app on a real device.
 - No reach, engagement, traffic or sales result is claimed.
-- Only three screens are reproduced publicly. The three that use model photography are withheld while the owner confirms the source and usage rights of the newer photos.
+- All six screens are shown. Model photography for the beige and black screens was supplied by the project lead, and its original source is not recorded here.
 - Updating this public GitHub documentation does not publish the Stories or deploy any WordPress change.
 
 ## Tools
