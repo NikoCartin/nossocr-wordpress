@@ -64,31 +64,33 @@ After the project lead shared the brand's verbal identity guide, the artwork was
 
 ## Royal Plus color story (Instagram Stories)
 
-A follow-up design and copy contribution led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer**, with Claude-assisted layout and Spanish copywriting. It is a six-screen 9:16 Story sequence (1080 x 1920 px) for Melissa Royal Plus in brown, beige and black, built to be viewed as one short story instead of six separate posts.
+A follow-up design and copy contribution led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer**. He set the concept, supplied and approved the photography and reviewed every screen, with Claude assisting layout, Spanish copywriting and export. The result is a six-screen 9:16 Story sequence (1080 x 1920 px) that presents one Melissa model by letting people choose a color, built to be viewed as one short story instead of six separate posts.
 
 ![The six Royal Plus Story screens in viewing order](../assets/nosso-royal-plus-story-preview.webp)
 
 ### Story structure
 
-1. **Hook:** "Un zapato. Tres estilos." with three side views of the same loafer and a prompt to vote, placed above the space left free for an Instagram poll sticker.
-2. **Brown color:** full-outfit model photo with a close-up inset of the shoes.
-3. **Beige color:** model photography with a second inset.
-4. **Black color:** model photography with a close-up inset.
-5. **Details:** the four design details shown earlier, with a round photo of each color.
-6. **Closing:** color swatches, size options and the nossocr.com call to action, with a line that invites viewers to share the story.
+1. **Hook:** "Un zapato. Tres estilos." with three side views of the same loafer and a vote prompt placed above the space left free for an Instagram poll sticker.
+2. **Brown, beige and black:** one screen per color, each with a model photo and a close-up inset of the shoes.
+3. **Details:** the four design details from the earlier carousel, with a round photo of each color.
+4. **Closing:** color swatches, size options and the nossocr.com call to action, with a line that invites viewers to share the story.
 
-### Design and copy decisions
+### How the slides were built
 
-- Same Nosso look as the carousel: cream, brown and terracotta, Poppins, rounded photo frames and the Nosso-only header. The Melissa Costa Rica logo is not used.
-- The first review found that the brown-color screen cropped the shoes out of the model photo. The screen was rebuilt with the full outfit plus a close-up inset, and the same inset pattern was used for beige and black, so the product is visible on every color screen.
-- Spanish voseo copy with short headlines per color. Following the Melissa verbal guide, the copy uses inviting verbs, names the product once per screen, and avoids prices, promotion claims and hashtags on the artwork.
-- A model photo whose shoe had no fringe was identified as a different model and left out. A very low-resolution group photo was also left out.
+- Each screen is an HTML and CSS layout at 1080 x 1920 px, in the Nosso palette (cream, brown, terracotta) with Poppins and the Nosso-only header. It is exported to PNG with Playwright. The Melissa Costa Rica logo is not used.
+- For the hook, the three side views were cropped to the measured outline of each shoe, so all three colors sit at the same size and position.
+### Decisions taken
+
+- **Photography:** the project lead supplied the beige and black photos, and each was checked against the product before use. A loafer without fringe was identified as a different model and left out. A very low-resolution group photo was left out because it would blur at full screen.
+- **Shoe always visible:** the first review found that the brown screen cropped the shoes out of the model photo. It was rebuilt with a full-outfit photo plus a close-up inset, and the same pattern was applied to beige and black.
+- **Layout fixes:** two headlines overlapped their photos and were shortened to fit. The project lead asked for a visible vote prompt on the hook, which was added above the poll sticker area.
+- **Copy:** short Spanish headlines in the brand voseo tone, following the Melissa verbal guide. Inviting verbs replace sales prompts, the product name is kept to the small eyebrow lines instead of repeating in every headline, and the artwork has no prices, promotions, unconfirmed claims or hashtags.
 
 ### Scope and limits
 
 - Six screens were prepared and reviewed as rendered 1080 x 1920 exports. They were not posted and not tested inside the Instagram app on a real device.
 - No reach, engagement, traffic or sales result is claimed.
-- All six screens are shown. Model photography for the beige and black screens was supplied by the project lead, and its original source is not recorded here.
+- Model photography for the beige and black screens was supplied by the project lead, and its original source is not recorded here. Product and model photography belongs to its respective owners and is shown for portfolio purposes only.
 - Updating this public GitHub documentation does not publish the Stories or deploy any WordPress change.
 
 ## Tools
