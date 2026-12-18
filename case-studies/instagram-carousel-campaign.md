@@ -62,6 +62,35 @@ After the project lead shared the brand's verbal identity guide, the artwork was
 - Visual fit was checked on rendered 1080 x 1920 exports of every slide. It was not tested inside the Instagram app on a real device.
 - Updating this public GitHub documentation does not publish the post or deploy any WordPress change.
 
+## Royal Plus color story (Instagram Stories)
+
+A follow-up design and copy contribution led by **Nícolas Cartín Reyes (@NikoCartin), Lead Developer**, with Claude-assisted layout and Spanish copywriting. It is a six-screen 9:16 Story sequence (1080 x 1920 px) for Melissa Royal Plus in brown, beige and black, built to be viewed as one short story instead of six separate posts.
+
+![Three of the six Story screens: hook, details and closing](../assets/nosso-royal-plus-story-preview.webp)
+
+### Story structure
+
+1. **Hook:** "Un zapato. Tres estilos." with three side views of the same loafer and a prompt to vote, placed above the space left free for an Instagram poll sticker.
+2. **Brown color:** full-outfit model photo with a close-up inset of the shoes.
+3. **Beige color:** model photography with a second inset.
+4. **Black color:** model photography with a close-up inset.
+5. **Details:** the four design details shown earlier, with a round photo of each color.
+6. **Closing:** color swatches, size options and the nossocr.com call to action, with a line that invites viewers to share the story.
+
+### Design and copy decisions
+
+- Same Nosso look as the carousel: cream, brown and terracotta, Poppins, rounded photo frames and the Nosso-only header. The Melissa Costa Rica logo is not used.
+- The first review found that the brown-color screen cropped the shoes out of the model photo. The screen was rebuilt with the full outfit plus a close-up inset, and the same inset pattern was used for beige and black, so the product is visible on every color screen.
+- Spanish voseo copy with short headlines per color. Following the Melissa verbal guide, the copy uses inviting verbs, names the product once per screen, and avoids prices, promotion claims and hashtags on the artwork.
+- A model photo whose shoe had no fringe was identified as a different model and left out. A very low-resolution group photo was also left out.
+
+### Scope and limits
+
+- Six screens were prepared and reviewed as rendered 1080 x 1920 exports. They were not posted and not tested inside the Instagram app on a real device.
+- No reach, engagement, traffic or sales result is claimed.
+- Only three screens are reproduced publicly. The three that use model photography are withheld while the owner confirms the source and usage rights of the newer photos.
+- Updating this public GitHub documentation does not publish the Stories or deploy any WordPress change.
+
 ## Tools
 
 Claude Design canvas (layout), HTML and CSS, Playwright (JPG export), Python and Pillow (preview), and Poppins.
