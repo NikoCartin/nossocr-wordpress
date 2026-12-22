@@ -58,6 +58,10 @@ After the approved Nosso palette review, relevant product-title hover and price 
 - Checked normal public page responses for desktop and mobile user agents after cache clearing. Targeted Sold out pages retained their label and the active PDP styling rules across cache MISS and HIT responses.
 - Mobile validation used an HTTP response with a mobile user agent, not a physical phone or Safari. No conversion, sales or performance outcome is claimed.
 
+## 6. Inventory request template and missing-photo list, December 2026
+
+After the Royal Plus colors were added, a spreadsheet was built from the latest store export so the store's administrator could report real stock. It has an instructions tab in Spanish, a current-inventory tab to fill in, a tab listing every product still missing images (colors with no photo and products with very few photos, prioritized, with a direct link to each product and a status dropdown) so the administrator can source them from the distributor's shared folder or other regional Melissa shops, and a blank tab with dropdowns for new products. The file is an operational working document and is not published here. A whole-number validation on the stock column did not survive the import into the spreadsheet tool, so the column is not validated.
+
 ## Results and deliverables
 
 | Workstream | Prepared or completed output |

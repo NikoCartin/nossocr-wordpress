@@ -99,9 +99,28 @@ Out-of-stock products now carry an "Agotado" pill in the brand brown. It is a sm
 
 The four-point strip under the home header (official distributor, nationwide shipping, secure payment, store pickup) now has an inline SVG line icon beside each item, in the accent terracotta on the dark brown band. The icons are inline so they add no requests. Checked at desktop and phone widths.
 
+## Royal Plus color selector on the homepage
+
+The Royal Plus offer section on the homepage now shows all three colors of the shoe instead of one. A "Choose your color" row of three pill buttons (Café, Beige, Negro) sits under the offer copy. Choosing a color swaps the large photo and the smaller side photo, using the catalog photography of each color. The selector is plain markup and CSS plus a few lines of inline script that change a data attribute on the photo group, so it adds no libraries and no extra requests until a color is chosen (photos of the other two colors load lazily). The buttons are real `button` elements with `aria-pressed` state and a visible keyboard focus ring. On phones the label takes its own line and the three buttons share one row below it. The offer copy was updated to mention the three colors. The discount copy and promotional price shown for the offer apply to the whole product, so the colors share them; whether the promotion covers every color was not confirmed by the owner at the time of writing.
+
+The three colors themselves were added to the existing product as new variations through the store's import tool, with photography prepared for the store (resized and compressed) and the same size run as the original color.
+
+## Clickable collection hero
+
+The three products in the "new collection" homepage hero (circle photo and name) now link to their own product pages. That hero lives in the page builder's saved content, so the links are added server-side when the page is rendered: each product block is wrapped in a link whose wrapper does not change the existing layout, with an accessible label, a subtle hover scale and a visible focus ring. A scoped override keeps the hero's existing "links look like buttons" rule from painting the wrapper. Verified by clicking the circles and the names at desktop, tablet and phone widths. One consequence: if those three products are ever swapped inside the page builder, the three destination addresses in the server file must be updated as well.
+
+## Flat WhatsApp button
+
+The floating WhatsApp button used a remote logo file that includes its own green gradient and a lighter ring, which read as a second shade of green and a texture on top of the button's own background. It was replaced with a flat single green circle and the white glyph drawn as an inline vector, with no remote image and only a soft shadow. The change is site-wide because the button comes from a shared footer element. The measured colors across the circle are identical.
+
+## Cache verification
+
+Two of these updates looked correct when tested with a cache-busting address but were still stale on the normal address that customers load, because the server and CDN page caches kept serving an older copy for several minutes after a purge. From these changes on, homepage changes are verified on the plain address (no query string), including a mobile user agent, and the page headers are checked before the work is reported as live.
+
 ## Testing and limits
 
 - Checked with screenshots at 1440 px and 390 px on the homepage, a collection page, cart, account, contact, product, policy and category and brand pages (Melissa, Women, Men and one brand at both widths). Product-page centering was measured numerically on the live page.
+- The color selector, the clickable hero products and the flat WhatsApp button were checked on the live page at desktop, tablet and phone widths with automated browser runs (click targets resolved to the right product pages, selector swaps confirmed, no console errors), and the layouts were viewed in screenshots at desktop and phone widths. A physical-device check was not done.
 - Checkout was not exercised because an empty cart redirects, and no orders or payments were created.
 - Not tested on physical devices or across browsers beyond Chromium. Some secondary pages were reviewed after the first pass only where they were changed.
 - No conversion, revenue or performance uplift was measured, and none is claimed.
