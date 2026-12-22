@@ -4,7 +4,7 @@ Nícolas Cartín Reyes (@NikoCartin) is the Lead Developer. Preserve his leaders
 
 Document every NossoCR contribution in GitHub only after the work is complete and the user explicitly approves it. Delivering results or finishing tests is not approval. Once approved, update the corresponding case study and index without needing a separate documentation reminder, publish through the authorized repository, and verify the remote commit. If publication is blocked, report it as pending.
 
-Do not generate downloadable backups, ZIP archives or extra delivery packages unless the user requests them. GitHub is the normal record for approved work. This replaces the earlier instruction to document automatically before closing a contribution.
+Do not generate downloadable backups, ZIP archives or extra delivery packages unless the user requests them. GitHub is the normal record for approved work. The step-by-step procedure for approved work is in [DOCUMENTATION_WORKFLOW.md](DOCUMENTATION_WORKFLOW.md).
 
 This public repository contains sanitized portfolio material. Keep operational implementation, raw QA records and deployment backups in the private maintenance repository. Never publish customer/order data, cookies, credentials, real nonces, production exports, prices, inventory values, SKU lists or internal implementation identifiers here.
 
