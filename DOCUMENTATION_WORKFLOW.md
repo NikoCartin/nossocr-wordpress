@@ -43,7 +43,7 @@ Customer or order data, cookies, credentials, real nonces, production exports, p
 Before committing, scan the changed files and fix any hit:
 
 ```bash
-git diff --cached -U0 | grep -nE '₡|\$[0-9]|SKU|wa\.me|\+?506[0-9]{7,8}|password|nonce|cookie|u[0-9]{9}' ; git diff --cached | grep -n '—'
+git diff --cached -U0 | grep -nE '₡|\$[0-9]|SKU|wa\.me|\+?506[0-9]{7,8}|password|nonce|cookie|u[0-9]{9}' ; git diff --cached | grep -nP '\x{2014}'
 ```
 
 ## 6. Publish and verify
